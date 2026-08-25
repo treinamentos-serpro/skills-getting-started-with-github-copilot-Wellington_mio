@@ -142,3 +142,7 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+#signup-form {
+  text-align: center;
+}
